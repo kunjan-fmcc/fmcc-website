@@ -14,4 +14,14 @@ class AdminController extends Controller
     public function addstudents(){
         return view('admin_layout.students.add_students');
     }
+
+    public function uploadadvertiesment(){
+        return view('advertiesment.advertiesment');
+    }
+
+        public function studentsdetails(){
+return view('students_details.students_details');
+        }
+
+
 }
